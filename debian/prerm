@@ -1,0 +1,12 @@
+\
+#!/bin/bash
+set -e
+
+case "$1" in
+  remove|purge)
+    echo "Removing Symon First Boot Kit package."
+    echo "Scripts under /usr/local/share/symon-first-boot may remain."
+    ;;
+esac
+
+exit 0

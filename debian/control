@@ -1,0 +1,16 @@
+\
+Source: symon-first-boot
+Section: admin
+Priority: optional
+Maintainer: Garrett <youremail@example.com>
+Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13)
+
+Package: symon-first-boot
+Architecture: all
+Depends: bash, coreutils, wget, ca-certificates, ${misc:Depends}
+Description: Symon first boot and QoL setup kit for Debian 13
+ This package installs Symon’s first boot scripts, QoL tweaks,
+ and SyMoNeuRaL placeholder helper into /usr/local/share/symon-first-boot.
+ It does NOT execute them automatically; you run them manually
+ after installation.

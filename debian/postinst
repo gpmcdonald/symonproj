@@ -1,0 +1,16 @@
+\
+#!/bin/bash
+set -e
+
+case "$1" in
+  configure)
+    echo "Symon First Boot Kit installed."
+    echo "Scripts are in: /usr/local/share/symon-first-boot"
+    echo "Run as needed, e.g.:"
+    echo "  sudo /usr/local/share/symon-first-boot/first_boot_symon.sh"
+    echo "  sudo /usr/local/share/symon-first-boot/symon_qol_tweaks.sh"
+    echo "  sudo /usr/local/share/symon-first-boot/symoneural_placeholder.sh"
+    ;;
+esac
+
+exit 0

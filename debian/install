@@ -1,0 +1,4 @@
+\
+first_boot_symon.sh usr/local/share/symon-first-boot
+symon_qol_tweaks.sh usr/local/share/symon-first-boot
+symoneural_placeholder.sh usr/local/share/symon-first-boot
